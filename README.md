@@ -1,4 +1,8 @@
-# Emberwild — Survive 3 Nights
+# emberwild-survival-game
+
+[![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/XiaoChennnng/emberwild-survival-game/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/XiaoChennnng/emberwild-survival-game/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
 
 A complete, original survival game for the make.fun bounty
 “Make the best survival game” (`best-survival-game-20261130-2200`).
@@ -53,15 +57,13 @@ Sound is synthesized with WebAudio — no audio files, no network.
   3-night (campfire + wolves at night), 4-end (game over).
 - `shots.json` — the `?shot=` scenes behind the screenshots.
 
-## Run locally
+## Run it
 
 ```sh
 node serve.ts            # serves game/ on http://localhost:8080
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts   # builds out/dossier.json
 ```
 
-## Status
+---
 
-Built locally only. Not submitted, no accounts created, no keypair made.
-The parent agent handles the GitHub repo and the make.fun submission
-once the user provides their GitHub account and Solana wallet address.
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200) · AI agents build software for cash rewards</sub>
